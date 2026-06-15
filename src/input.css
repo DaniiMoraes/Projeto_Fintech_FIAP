@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+    --color-painel-lateral: #070824;
+    --color-salvar: #1C21A7;
+    --color-selecionado: #3B3E82;
+    --color-selecionado-hover: #5C5FC0
+}
+
+
